@@ -1,23 +1,34 @@
 <p align="center">
-  <img src="https://www.ntc.edu/sites/default/files/styles/full_width_16_9/public/2021-06/software-development-specialist.jpg" alt="Sofware developer header" width="auto" height="250" />
+  <img src="https://www.ntc.edu/sites/default/files/styles/full_width_16_9/public/2021-06/software-development-specialist.jpg" alt="Software developer header" height="250" />
 </p>
-<h1 align="center">
-  Hi 👋, I'm Fabricio Bertani
-</h1>
+
+<h1 align="center">Hi 👋, I'm Fabricio Bertani</h1>
+
 <h3 align="center">
-  Experienced back-end and mobile app developer for 7+ years, specializing in .Net, Android, Xamarin, .Net Maui and Flutter. Highly adaptable and committed to delivering top-quality software. 👨‍💻
+  Senior Software Developer with 10 years of experience designing and delivering software solutions. Experienced in C#, .NET, ASP.NET Core, cloud technologies, and cross-platform development. Specialized in mobile development, backend engineering, and software architecture, with experience in technical leadership and delivering scalable, maintainable, and high-quality software. 👨‍💻
 </h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=fabribertani&label=Profile%20views&color=0e75b6&style=flat" alt="fabribertani" />
 </p>
 
-- :memo: I regularly write articles on [![Medium Badge](https://img.shields.io/badge/-Medium-white?style=flat&logo=Medium&logoColor=black)](https://medium.com/@fabricio-bertani)
-- 😄 Pronouns: he/him/his.
-- 💬 Ask me about anything, I am happy to help.
+<h3>Areas of Expertise</h3>
+
+- 💻 <b>Software Development</b>: C#, .NET, ASP.NET Core, REST APIs, microservices.
+- 📱 <b>Cross-platform Development</b>: .NET MAUI, Xamarin.Forms, Flutter, React Native, Android.
+- 🏗️ <b>Software Architecture</b>: Clean Architecture, MVVM, MVC, scalable application design.
+- ☁️ <b>Cloud Platforms</b>: Microsoft Azure, AWS.
+- 🗄️ <b>Databases</b>: SQL Server, PostgreSQL, SQLite.
+- 👔 <b>Technical Leadership</b>: Team leadership, mentoring, code reviews, and Agile methodologies.
+
+<h3>More about me</h3>
+
+- :memo: I write articles on [![Medium Badge](https://img.shields.io/badge/-Medium-white?style=flat&logo=Medium&logoColor=black)](https://medium.com/@fabricio-bertani)
+- 😄 Pronouns: he/him.
+- 💬 I'm always interested in discussing software engineering, architecture, and technology. Feel free to connect!
 - :zap: Fun fact: **I can hold my breath for ten minutes** 🐒🏝️
 
-<h3 align="center">You can reach me at :</h3>
+<h3 align="center">You can reach me at:</h3>
 <p align="center">
   <a href="https://linkedin.com/in/fabricio-bertani" target="blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="fabricio-bertani" height="30" width="40" />
@@ -26,21 +37,20 @@
   </a>
   <a href="https://dev.to/fabribertani" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="fabribertani" height="30" width="40" />
   </a>
-  <a href="https://twitter.com/fabribertani" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="fabribertani" height="30" width="40" />
-  </a>
 </p>
 
-<h1></h1>
+---
+
 <h3 align="center">📈 My GitHub Stats:</h3>
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=fabribertani&show_icons=true&hide_border=true&&count_private=true&include_all_commits=true&locale=en&theme=tokyonight" alt="fabribertani" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs?username=fabribertani&show_icons=true&hide_border=true&locale=en&layout=compact&theme=tokyonight" alt="fabribertani" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=fabribertani&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&locale=en&theme=tokyonight" alt="fabribertani" loading="lazy" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs?username=fabribertani&show_icons=true&hide_border=true&locale=en&layout=compact&theme=tokyonight" alt="fabribertani" loading="lazy" />
 </p>
 <p align="center">
-  <img src="http://github-readme-streak-stats.herokuapp.com?user=fabribertani&theme=dark&background=0D1117" alt="fabribertani" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=fabribertani&theme=dark&background=0D1117" alt="fabribertani" loading="lazy" />
 </p>
 
-<h1></h1>
+---
 
 ### 📖 Some blog posts
 <!-- BLOG-POST-LIST:START -->
@@ -52,9 +62,9 @@
 - [Implementing AiForms.Dialogs with Xamarin Forms](https://fabricio-bertani.medium.com/implementing-aiforms-dialogs-with-xamarin-forms-60dc93903847?source=rss-e6e92e172a08------2)
 <!-- BLOG-POST-LIST:END -->
 
-<h1></h1>
+---
 
-<h3 align="center">Or support:</h3>
+<h3 align="center">You can also support my work:</h3>
 <p align="center">
   <a href="https://www.buymeacoffee.com/fabribertani">
     <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="fabribertani" />
