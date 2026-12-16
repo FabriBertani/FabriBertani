@@ -17,7 +17,7 @@
 - 💻 <b>Software Development</b>: C#, .NET, ASP.NET Core, REST APIs, microservices.
 - 📱 <b>Cross-platform Development</b>: .NET MAUI, Xamarin.Forms, Flutter, React Native, Android.
 - 🏗️ <b>Software Architecture</b>: Clean Architecture, MVVM, MVC, scalable application design.
-- ☁️ <b>Cloud Platforms</b>: Microsoft Azure, AWS.
+- ☁️ <b>Cloud Platforms & Services</b>: Microsoft Azure, AWS, Google Cloud Platform (GCP), Firebase.
 - 🗄️ <b>Databases</b>: SQL Server, PostgreSQL, SQLite.
 - 👔 <b>Technical Leadership</b>: Team leadership, mentoring, code reviews, and Agile methodologies.
 
